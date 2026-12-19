@@ -65,7 +65,7 @@ Winlator
 
 Download Winlator for Android from its official GitHub releases.
 
-"GitHub" (https://img.shields.io/badge/GitHub-Download%20Winlator-181717?logo=github&logoColor=white)"(https://github.com/brunodev85/winlator/releases)
+"GitHub"(https://img.shields.io/badge/GitHub-Download%20Winlator-181717?logo=github&logoColor=white)"(https://github.com/brunodev85/winlator/releases)
 
 Created By
 
@@ -75,7 +75,7 @@ AGYTP Creations
 
 YouTube Channel
 
-"YouTube" (https://img.shields.io/badge/YouTube-ASSAM%20GAMING%20YT%20PRO-FF0000?logo=youtube&logoColor=white)"(httpsps://www.youtube.com/@ASSAMGAMINGYTPRO600)
+"YouTube"(https://img.shields.io/badge/YouTube-ASSAM%20GAMING%20YT%20PRO-FF0000?logo=youtube&logoColor=white)"(httpsps://www.youtube.com/@ASSAMGAMINGYTPRO600)
 
 ---
 
